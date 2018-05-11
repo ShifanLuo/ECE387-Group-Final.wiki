@@ -8,3 +8,6 @@ Carlos Garcia- Fuentes
 Shifan Luo
 ### Phase 5. Assembling and Testing
 Shifan Luo, Nicole Sherman, Rachel Kevdzija, Carlos Garcia- Fuentes
+
+### Notes
+Due to the intricately interconnected facets of our system, eventually all of us had to learn how to work each other's parts. Especially when debugging became a priority.

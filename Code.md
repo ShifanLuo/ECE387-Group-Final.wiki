@@ -599,3 +599,5 @@ void normalizeValues()
   zAccelNormal = (zAccelRaw / 16384.0);
 }
 ```
+### Bluetooth Phone App
+[[https://github.com/ShifanLuo/ECE387-Group-Final/blob/master/PhoneCode.PNG]]

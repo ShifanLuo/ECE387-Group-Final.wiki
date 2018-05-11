@@ -3,8 +3,11 @@ Nowadays, there are many disabled people in the world, all of them cannot live l
 
 # Team Memeber
 Carlos Garcia-Fuentes
+
 Rachel Kevdzija
+
 Nicole Sherman
+
 Shifan Luo
 
 

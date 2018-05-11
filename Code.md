@@ -600,4 +600,5 @@ void normalizeValues()
 }
 ```
 ### Bluetooth Phone App
-[[https://github.com/ShifanLuo/ECE387-Group-Final/blob/master/PhoneCode.PNG]]
+[[https://github.com/ShifanLuo/ECE387-Group-Final/blob/master/phone1.PNG]]
+[[https://github.com/ShifanLuo/ECE387-Group-Final/blob/master/phone2.PNG]]

@@ -26,3 +26,5 @@ To achieve the goal, I will use Arduino as the platform. My design is to have a 
 [[https://github.com/ShifanLuo/ECE387-Group-Final/blob/master/unnamed%20(3).jpg]]
 ### Belt
 [[https://github.com/ShifanLuo/ECE387-Group-Final/blob/master/unnamed%20(2).jpg]]
+### Bluetooth Phone App
+[[https://github.com/ShifanLuo/ECE387-Group-Final/blob/master/Phone.PNG]]

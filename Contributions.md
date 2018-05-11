@@ -6,4 +6,4 @@
 
 ### Phase 4. Implement Bluetooth Phone App
 
-### Phase 5. Assembling
+### Phase 5. Assembling and Testing

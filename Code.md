@@ -1,5 +1,6 @@
 ### Left Shoe
 ``` C++
+//defining ultrasonic sensors 
 const int LSonicEcho = 22;
 const int LSonicTrig = 23;
 
@@ -19,6 +20,7 @@ const int LM1= 71;
 const int RM1 = 61;
 const int RL1 = 51;
 
+//defining sensitivity switch 
 const int SWL1 = 37;
  
 long Ldur1;
@@ -72,7 +74,7 @@ void loop() {
   digitalWrite(RSonicTrig,LOW);
   Rdur1 = pulseIn(RSonicEcho,HIGH);
 
-
+//if statement for short sensitivity 
  if (digitalRead(SWL1) == LOW){
 
 
@@ -126,6 +128,7 @@ void loop() {
   }
  }
   
+//if statement for long sensitivity 
  if (digitalRead(SWL1)  == HIGH){
   if(Ldur1 < 1000 && Mdur1 < 1000  && Rdur1 < 1000)
   {
@@ -180,6 +183,8 @@ void loop() {
 
 ### Right Shoe
 ``` C++
+
+//defining ultrasonic sensors 
 const int LSonicEcho = 22;
 const int LSonicTrig = 23;
 int SWR1 = 34;
@@ -246,6 +251,7 @@ void loop() {
   digitalWrite(RSonicTrig,LOW);
   Rdur2 = pulseIn(RSonicEcho,HIGH);
   
+  //if statement for short sensitivity 
   if(digitalRead(SWR1) == LOW){
   if(Ldur2 <500 && Mdur2 <500 && Rdur2 <500)
   {
@@ -294,6 +300,8 @@ void loop() {
 
   }
   }
+
+   //if statement for long sensitivity 
   if(digitalRead(SWR1) == HIGH){
   if(Ldur2 <1000 && Mdur2 <1000 && Rdur2 <1000)
   {
@@ -347,6 +355,8 @@ void loop() {
 
 ### Belt
 ``` C++
+
+//defining which sensor correlates to which shoe and sensor (L for left, R for right)
 const int LRed = 27;
 const int LYellow = 25;
 const int LGreen = 23;
@@ -355,6 +365,7 @@ const int RRed = 26;
 const int RYellow = 24;
 const int RGreen = 22;
 
+//accelerometer 
 long xAccelRaw, yAccelRaw, zAccelRaw;
 float xAccelNormal, yAccelNormal, zAccelNormal;
 

@@ -1,6 +1,13 @@
 # Abstract
 Nowadays, there are many disabled people in the world, all of them cannot live like a normal person because of their body. Scientists and engineers are working together to build, and help disabled people to have a better life. For example, there are artificial body parts to help people who needs it. There is one thing I noticed, people who are blind still using the guide cane. So, me and my group decide to build a system that help blindness. On my part, I’m going to build one of the sub-system, which is using two Arduino and let them communicate to each other using NRF24L01 chip.
 
+# Team Memeber
+Carlos Garcia-Fuentes
+Rachel Kevdzija
+Nicole Sherman
+Shifan Luo
+
+
 # Introduction
 Disability exists all over the world, and disabled people everywhere find themselves in precarious situations, living in a world that ignores and neglects their needs; from architecture, to the price and availability of aiding devices, daily life is often made difficult for disabled people. Scientists and engineers are working together to design and build devices with the potential to help disabled people lead easier lives. For example, there are artificial limbs to help people who might not have them. One thing I noticed was that people who are blind still use a guide cane or guide dog to guide them from point A to Point B. In my opinion, neither of the guide cane or guide dog are perfect. For example, guide cane is limited by can only detect one point each time, and the user will try have a idea what is surrounding area like base on the points and add them together. Also guide dog have also have disadvantage, guide dogs are still animals even they are trained. There are some situations that guide dogs don’t know what to do. That why I come with this idea, a system that can detect a large surrounding area and also controlled but the user. 
 

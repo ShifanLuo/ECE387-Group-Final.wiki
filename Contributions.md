@@ -7,3 +7,4 @@ Shifan Luo,
 ### Phase 4. Implement Bluetooth Phone App
 Shifan Luo
 ### Phase 5. Assembling and Testing
+Shifan Luo,
